@@ -145,7 +145,7 @@ Item {
                 rowSpacing: 16
 
                 Card {
-                    title: qsTr("DPI activo")
+                    title: backend.ready ? qsTr("DPI activo") : qsTr("DPI seleccionado")
                     Text {
                         text: page.stageSummary()
                         color: T.text
@@ -207,7 +207,7 @@ Item {
                         font.weight: Font.Bold
                     }
                     Text {
-                        text: backend.charging ? qsTr("Cargando por cable") : qsTr("Sin cargar")
+                        text: backend.charging ? qsTr("Cargando por cable") : (backend.battery >= 0 ? qsTr("Sin cargar") : qsTr("Sin datos"))
                         color: backend.charging ? T.info : T.muted
                         font.family: T.fontFamily
                         font.pixelSize: 12

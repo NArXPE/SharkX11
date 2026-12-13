@@ -473,6 +473,10 @@ class Backend(QObject):
             if battery:
                 self._charging, self._battery = bool(battery[0]), int(battery[1])
                 self.batteryChanged.emit()
+            elif self._battery != -1 or self._charging:
+                self._battery = -1
+                self._charging = False
+                self.batteryChanged.emit()
             changed = not self._connected or self._asleep
             self._connected = True
             self._asleep = False
@@ -541,6 +545,20 @@ class Backend(QObject):
         changed = self._connected or self._asleep
         self._connected = False
         self._asleep = False
+        if self.info_data:
+            self.info_data = {}
+            self.infoChanged.emit()
+        if self.diagnostics_data:
+            self.diagnostics_data = {}
+            self.diagnosticsChanged.emit()
+        if self._battery != -1 or self._charging:
+            self._battery = -1
+            self._charging = False
+            self.batteryChanged.emit()
+        # El pie no puede seguir diciendo "ratón dormido" cuando ya no hay dispositivo.
+        self._status = tr("device.none")
+        self._status_kind = "neutral"
+        self.statusChanged.emit()
         if changed:
             self.deviceChanged.emit()
 

@@ -165,7 +165,9 @@ Item {
                                 onPicked: function (color) { backend.edit("lighting.color", T.arrayFromHex(T.rgbString(color))) }
                             }
                             Text {
-                                text: qsTr("Modo actual: %1").arg(page.modeLabel(T.value(backend.draft, "lighting.mode", "off")))
+                                text: backend.ready
+                                      ? qsTr("Modo actual: %1").arg(page.modeLabel(T.value(backend.draft, "lighting.mode", "off")))
+                                      : qsTr("Modo seleccionado: %1").arg(page.modeLabel(T.value(backend.draft, "lighting.mode", "off")))
                                 color: T.muted
                                 font.family: T.fontFamily
                                 font.pixelSize: 11

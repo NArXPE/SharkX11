@@ -4,6 +4,19 @@ All notable changes to SharkX11 are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] — 2026-12-13
+
+### Fixed
+
+- Clear the last model, transport, battery and diagnostics when the mouse
+  disconnects, so the header no longer shows “Sin dispositivo” next to stale
+  device data.
+- Show “Sin datos” for an unknown battery in the sidebar and the summary, and
+  reset the footer status on disconnect instead of keeping “El ratón está
+  dormido” while no device is present.
+- Label offline DPI, lighting and stage values as selected instead of
+  active/current, matching the disabled Apply buttons.
+
 ## [0.1.0] — 2026-12-12
 
 ### Added

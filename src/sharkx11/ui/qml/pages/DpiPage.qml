@@ -34,7 +34,7 @@ Item {
             }
 
             Card {
-                title: qsTr("Etapa activa")
+                title: backend.ready ? qsTr("Etapa activa") : qsTr("Etapa seleccionada")
                 subtitle: qsTr("El botón DPI del ratón recorre las etapas activas.")
                 RowLayout {
                     spacing: 8

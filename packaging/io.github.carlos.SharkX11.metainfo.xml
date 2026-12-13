@@ -37,6 +37,11 @@
     <category>HardwareSettings</category>
   </categories>
   <releases>
+    <release version="0.1.1" date="2026-12-13">
+      <description>
+        <p>Clear stale model, transport, battery and diagnostics when the mouse disconnects, and label offline values as selected instead of current.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-12">
       <description>
         <p>First release: DPI, lighting, polling, buttons, macros, profiles, backups, CLI and Flatpak packaging.</p>

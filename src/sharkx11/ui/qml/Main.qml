@@ -255,7 +255,7 @@ ApplicationWindow {
                             }
                         }
                         Text {
-                            text: backend.charging ? qsTr("Cargando") : qsTr("Descargando")
+                            text: backend.charging ? qsTr("Cargando") : (backend.battery >= 0 ? qsTr("Descargando") : qsTr("Sin datos"))
                             color: backend.charging ? T.info : T.muted
                             font.family: T.fontFamily
                             font.pixelSize: 10
