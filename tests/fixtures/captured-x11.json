@@ -1,0 +1,25 @@
+{
+  "captured": "2026-12-12T16:32:00+0100",
+  "device": {
+    "pid": "fa60",
+    "transport": "2.4G",
+    "name": "LXDDZ 2.4G Wireless Device",
+    "serial": "LXD-001"
+  },
+  "model": 85,
+  "battery": [
+    false,
+    54
+  ],
+  "frames": {
+    "0x0b": "0b 08 01 12 00 00 00 00",
+    "0x06": "06 09 01 01 fe 00 00 00 00",
+    "0x05": "05 0f 01 00 03 a8 7f 00 ff 01 04 02 2e 00 00",
+    "0x04": "04 38 01 00 01 3f 20 20 12 1c 38 4b 75 81 01 01 00 00 00 00 00 01 00 00 03 ff 00 00 00 ff 00 00 00 ff ff ff 00 00 ff ff ff 00 ff ff 40 00 ff ff ff 02 0f 62 00 00 00 00",
+    "0x04_read": "04 38 00 01 3f 20 20 12 1c 38 4b 75 81 01 01 00 00 00 00 00 01 00 00 03 ff 00 00 00 ff 00 00 00 ff ff ff 00 00 ff ff ff 00 ff ff 40 00 ff ff ff 02 0f 62 00 00 00 00 00"
+  },
+  "events": [
+    "03 55 40 01 36"
+  ],
+  "note": "Live capture 2026-12-12 17:10 (receiver 1d57:fa60). 0x04 is returned as the canonical write layout when the exact report size is requested; 0x04_read is the shifted layout seen when a larger buffer is requested."
+}

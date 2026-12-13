@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=SharkX11
+GenericName=Mouse configurator
+Comment=Configure the Attack Shark X11: DPI, lighting, polling, buttons, macros
+Exec=sharkx11
+Icon=io.github.carlos.SharkX11
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+Keywords=mouse;gaming;dpi;macro;attack shark;x11;
+StartupNotify=true
+StartupWMClass=io.github.carlos.SharkX11

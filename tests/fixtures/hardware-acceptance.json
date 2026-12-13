@@ -1,0 +1,339 @@
+{
+  "original": {
+    "schema": 1,
+    "model": 85,
+    "firmware": "1.12",
+    "dpi": {
+      "stages": [
+        {
+          "dpi": 800,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "dpi": 1200,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 2400,
+          "enabled": true,
+          "color": [
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 3200,
+          "enabled": true,
+          "color": [
+            255,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 5000,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            255
+          ]
+        },
+        {
+          "dpi": 22000,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            64,
+            0
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "active": 3,
+      "angle_snap": false,
+      "ripple": true
+    },
+    "lighting": {
+      "mode": "off",
+      "brightness": 8,
+      "speed": 6,
+      "color": [
+        127,
+        0,
+        255
+      ],
+      "sleep": 1,
+      "deep_sleep": 10,
+      "debounce": 4
+    },
+    "polling": 1000,
+    "buttons": [
+      "left",
+      "right",
+      "middle",
+      "off",
+      "off",
+      "dpi_cycle",
+      "forward",
+      "back",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "scroll_up",
+      "scroll_down"
+    ],
+    "macros": {},
+    "shell": false
+  },
+  "tests": {
+    "polling": {
+      "error": "DeviceAsleepError: The mouse is asleep. Move it and retry."
+    },
+    "dpi": {
+      "applied": true,
+      "readback": {
+        "stages": [
+          {
+            "dpi": 1000,
+            "enabled": true,
+            "color": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "dpi": 1200,
+            "enabled": true,
+            "color": [
+              0,
+              255,
+              0
+            ]
+          },
+          {
+            "dpi": 2400,
+            "enabled": true,
+            "color": [
+              0,
+              0,
+              255
+            ]
+          },
+          {
+            "dpi": 3200,
+            "enabled": true,
+            "color": [
+              255,
+              255,
+              0
+            ]
+          },
+          {
+            "dpi": 5000,
+            "enabled": true,
+            "color": [
+              0,
+              255,
+              255
+            ]
+          },
+          {
+            "dpi": 22000,
+            "enabled": true,
+            "color": [
+              255,
+              0,
+              255
+            ]
+          },
+          {
+            "dpi": 50,
+            "enabled": false,
+            "color": [
+              255,
+              64,
+              0
+            ]
+          },
+          {
+            "dpi": 50,
+            "enabled": false,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          }
+        ],
+        "active": 3,
+        "angle_snap": false,
+        "ripple": true
+      }
+    },
+    "lighting": {
+      "error": "DeviceAsleepError: The mouse did not answer the read of report 0x04. Move the mouse to wake it and retry."
+    },
+    "restore-lighting": {
+      "error": "The mouse did not answer the read of report 0x05. Move the mouse to wake it and retry."
+    },
+    "restore-polling": {
+      "error": "The mouse did not answer the read of report 0x0b. Move the mouse to wake it and retry."
+    }
+  },
+  "final": {
+    "schema": 1,
+    "model": 85,
+    "firmware": "1.12",
+    "dpi": {
+      "stages": [
+        {
+          "dpi": 800,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "dpi": 1200,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 2400,
+          "enabled": true,
+          "color": [
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 3200,
+          "enabled": true,
+          "color": [
+            255,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 5000,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            255
+          ]
+        },
+        {
+          "dpi": 22000,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            64,
+            0
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "active": 3,
+      "angle_snap": false,
+      "ripple": true
+    },
+    "lighting": {
+      "mode": "off",
+      "brightness": 8,
+      "speed": 6,
+      "color": [
+        127,
+        0,
+        255
+      ],
+      "sleep": 1,
+      "deep_sleep": 10,
+      "debounce": 4
+    },
+    "polling": 1000,
+    "buttons": [
+      "left",
+      "right",
+      "middle",
+      "off",
+      "off",
+      "dpi_cycle",
+      "forward",
+      "back",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "off",
+      "scroll_up",
+      "scroll_down"
+    ],
+    "macros": {},
+    "shell": false
+  },
+  "restored": true
+}

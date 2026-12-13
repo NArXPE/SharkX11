@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161b21"/>
+      <stop offset="1" stop-color="#0a0c0f"/>
+    </linearGradient>
+    <linearGradient id="fin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff463f"/>
+      <stop offset="1" stop-color="#c01612"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)" stroke="#2a3139" stroke-width="2"/>
+  <!-- shark fin -->
+  <path d="M64 176 C 78 118 108 82 150 66 C 138 96 136 120 142 146 C 158 132 176 124 196 122 C 178 152 156 172 126 182 Z"
+        fill="url(#fin)"/>
+  <!-- mouse silhouette -->
+  <path d="M84 196 C 84 170 100 154 122 154 C 144 154 160 170 160 196 C 160 216 146 228 122 228 C 98 228 84 216 84 196 Z"
+        fill="#e9edf2" opacity="0.92"/>
+  <path d="M122 156 L 122 196" stroke="#0a0c0f" stroke-width="4" stroke-linecap="round"/>
+  <rect x="116" y="160" width="12" height="20" rx="6" fill="#e2211c"/>
+  <path d="M92 208 C 104 218 140 218 152 208" stroke="#e2211c" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

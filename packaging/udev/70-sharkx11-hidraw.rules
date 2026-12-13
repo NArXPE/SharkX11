@@ -1,0 +1,4 @@
+# SharkX11 — hidraw access for the Attack Shark X11 receiver and cable.
+# Prefix 70- is required: uaccess is applied by 73-seat-late.rules.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1d57", ATTRS{idProduct}=="fa60", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1d57", ATTRS{idProduct}=="fa55", TAG+="uaccess"

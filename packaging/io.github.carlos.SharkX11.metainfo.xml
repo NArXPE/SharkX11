@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.carlos.SharkX11</id>
+  <name>SharkX11</name>
+  <summary>Configure the Attack Shark X11 gaming mouse on Linux</summary>
+  <summary xml:lang="es">Configura el ratón Attack Shark X11 en Linux</summary>
+  <description>
+    <p>
+      SharkX11 talks to the Attack Shark X11 over hidraw, through the 2.4G receiver
+      or the USB cable. It configures DPI stages, lighting, polling rate, buttons,
+      onboard macros and power timers, keeps PC profiles with JSON export/import and
+      verifies every write by reading the report back.
+    </p>
+    <p>
+      It includes a Command Line Interface (<code>sharkx11ctl</code>) for diagnostics
+      and scripting, a system tray icon and an optional autostart entry. No Wine and no
+      cloud service are involved.
+    </p>
+    <p xml:lang="es">
+      SharkX11 habla con el Attack Shark X11 por hidraw, con el receptor 2.4G o el
+      cable USB. Configura etapas DPI, iluminación, polling, botones, macros onboard y
+      temporizadores, guarda perfiles de PC con exportación/importación JSON y verifica
+      cada escritura leyendo de nuevo el informe.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.carlos.SharkX11.desktop</launchable>
+  <url type="homepage">https://github.com/NArXPE/SharkX11</url>
+  <url type="bugtracker">https://github.com/NArXPE/SharkX11/issues</url>
+  <developer id="io.github.carlos">
+    <name>Carlos</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <categories>
+    <category>Settings</category>
+    <category>HardwareSettings</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-12-12">
+      <description>
+        <p>First release: DPI, lighting, polling, buttons, macros, profiles, backups, CLI and Flatpak packaging.</p>
+      </description>
+    </release>
+  </releases>
+</component>

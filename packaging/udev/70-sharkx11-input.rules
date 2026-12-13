@@ -1,0 +1,4 @@
+# SharkX11 — evdev access for the macro recorder.
+# Only the keyboard and the X11 receiver; never the whole input group.
+SUBSYSTEM=="input", ATTRS{idVendor}=="258a", ATTRS{idProduct}=="0190", TAG+="uaccess"
+SUBSYSTEM=="input", ATTRS{idVendor}=="1d57", ATTRS{idProduct}=="fa60", TAG+="uaccess"

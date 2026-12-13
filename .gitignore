@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.flatpak-builder/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.qm
+!src/sharkx11/resources/translations/*.qm
+.idea/
+.vscode/
+packaging/build/
+packaging/repo/

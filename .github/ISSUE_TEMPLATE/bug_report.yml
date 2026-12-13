@@ -1,0 +1,98 @@
+name: Bug report
+description: Algo no funciona como debería en SharkX11.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. No publiques datos privados ni claves. Si el fallo
+        permite escribir valores peligrosos en el ratón, usa el canal privado de
+        [SECURITY.md](../blob/main/SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: Qué ocurre
+      description: Describe el fallo y el mensaje exacto que ves.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abro la página DPI
+        2. Cambio la etapa 1 a 1000
+        3. Pulo Aplicar
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Instalación
+      options:
+        - Flatpak
+        - Portable (packaging/install.sh --portable)
+        - Desde el código (pip install -e)
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Sistema
+      options:
+        - Bazzite
+        - Fedora Atomic
+        - Otra distribución Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de SharkX11
+      description: La ves en Ajustes o con `sharkx11ctl --version`.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Conexión del ratón
+      options:
+        - Receptor 2.4G (1d57:fa60)
+        - Cable USB (1d57:fa55)
+        - No detectado / otro
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnóstico
+      description: |
+        Pega la salida de `sharkx11ctl info` y `sharkx11ctl diagnose` si el ratón
+        responde. Revisa antes que no incluya rutas personales.
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o captura
+      description: Arranca la GUI desde la terminal para ver la salida, o adjunta una captura.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: He probado con el ratón despierto y el receptor conectado.
+          required: true
+        - label: He buscado un issue parecido antes de abrir este.
+          required: true
+        - label: No he incluido contraseñas, tokens ni datos privados.
+          required: true

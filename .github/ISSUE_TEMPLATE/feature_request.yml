@@ -1,0 +1,62 @@
+name: Feature request
+description: Propón una mejora o una función nueva para SharkX11.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de proponer, revisa el alcance en el README: Bluetooth, DFU y otros
+        modelos de Attack Shark están fuera del proyecto por ahora.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué problema resuelve
+      description: Describe la necesidad real, no solo la solución que imaginas.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solución propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - GUI / QML
+        - CLI sharkx11ctl
+        - DPI
+        - Iluminación
+        - Polling
+        - Botones
+        - Macros
+        - Perfiles y backups
+        - Flatpak / instalación
+        - Documentación
+        - Otra
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Evidencia de hardware
+      description: |
+        Si la función necesita un informe o comando nuevo, indica cómo lo has
+        comprobado (captura de tráfico, lectura del firmware, documentación).
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: He revisado que no exista una propuesta parecida.
+          required: true
+        - label: Entiendo que las escrituras nuevas deben ser seguras y verificables.
+          required: true

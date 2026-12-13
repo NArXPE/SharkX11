@@ -1,0 +1,121 @@
+{
+  "info": {
+    "path": "/dev/hidraw2",
+    "name": "LXDDZ 2.4G Wireless Device",
+    "transport": "2.4G",
+    "serial": "LXD-001",
+    "pid": "fa60",
+    "model": "0x55",
+    "model_name": "X11",
+    "version": "1.12",
+    "battery": [
+      false,
+      54
+    ]
+  },
+  "battery": [
+    false,
+    54
+  ],
+  "frames": {
+    "0x0b": "0b 08 01 12 00 00 00 00",
+    "0x06": "06 09 01 01 fe 00 00 00 00",
+    "0x05": "05 0f 01 00 03 a8 7f 00 ff 01 04 02 2e 00 00",
+    "0x04": "04 38 01 00 01 3f 20 20 12 1c 38 4b 75 81 01 01 00 00 00 00 00 01 00 00 03 ff 00 00 00 ff 00 00 00 ff ff ff 00 00 ff ff ff 00 ff ff 40 00 ff ff ff 02 0f 62 00 00 00 00"
+  },
+  "decoded": {
+    "dpi": {
+      "stages": [
+        {
+          "dpi": 800,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            0
+          ]
+        },
+        {
+          "dpi": 1200,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 2400,
+          "enabled": true,
+          "color": [
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 3200,
+          "enabled": true,
+          "color": [
+            255,
+            255,
+            0
+          ]
+        },
+        {
+          "dpi": 5000,
+          "enabled": true,
+          "color": [
+            0,
+            255,
+            255
+          ]
+        },
+        {
+          "dpi": 22000,
+          "enabled": true,
+          "color": [
+            255,
+            0,
+            255
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            64,
+            0
+          ]
+        },
+        {
+          "dpi": 50,
+          "enabled": false,
+          "color": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "active": 3,
+      "angle_snap": false,
+      "ripple": true
+    },
+    "lighting": {
+      "mode": "off",
+      "brightness": 8,
+      "speed": 6,
+      "color": [
+        127,
+        0,
+        255
+      ],
+      "sleep": 1,
+      "deep_sleep": 10,
+      "debounce": 4
+    },
+    "polling": 1000
+  }
+}

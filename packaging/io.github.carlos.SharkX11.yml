@@ -1,0 +1,47 @@
+app-id: io.github.carlos.SharkX11
+runtime: org.kde.Platform
+runtime-version: "6.11"
+sdk: org.kde.Sdk
+base: io.qt.PySide.BaseApp
+base-version: "6.11"
+command: sharkx11
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --device=all
+  - --device=input
+  - --filesystem=xdg-documents
+  - --filesystem=xdg-config/autostart:create
+  - --talk-name=org.freedesktop.Notifications
+  - --talk-name=org.kde.StatusNotifierWatcher
+
+modules:
+  - name: sharkx11
+    buildsystem: simple
+    build-commands:
+      - install -d /app/share/sharkx11
+      - cp -r src/sharkx11 /app/share/sharkx11/sharkx11
+      - |
+        set -e
+        install -d /app/bin
+        printf '#!/bin/sh\nexport PYTHONPATH=/app/share/sharkx11${PYTHONPATH:+:$PYTHONPATH}\nexec python3 -m sharkx11.ui.app "$@"\n' > /app/bin/sharkx11
+        printf '#!/bin/sh\nexport PYTHONPATH=/app/share/sharkx11${PYTHONPATH:+:$PYTHONPATH}\nexec python3 -m sharkx11.cli.main "$@"\n' > /app/bin/sharkx11ctl
+        chmod 755 /app/bin/sharkx11 /app/bin/sharkx11ctl
+      - install -Dm644 packaging/io.github.carlos.SharkX11.desktop /app/share/applications/io.github.carlos.SharkX11.desktop
+      - install -Dm644 packaging/io.github.carlos.SharkX11.metainfo.xml /app/share/metainfo/io.github.carlos.SharkX11.metainfo.xml
+      - install -Dm644 src/sharkx11/resources/icons/app.svg /app/share/icons/hicolor/scalable/apps/io.github.carlos.SharkX11.svg
+      - install -Dm644 LICENSE /app/share/licenses/io.github.carlos.SharkX11/LICENSE
+    sources:
+      - type: dir
+        path: ..
+        skip:
+          - .venv
+          - .git
+          - build
+          - dist
+          - packaging/.flatpak-builder
+          - packaging/build
+          - packaging/repo

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sharkx11"
+version = "0.1.0"
+description = "Linux configurator for the Attack Shark X11 wireless gaming mouse"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Carlos" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.7"]
+dev = ["pytest>=8", "pytest-qt>=4.4", "ruff>=0.6", "mypy>=1.10"]
+
+[project.scripts]
+sharkx11 = "sharkx11.ui.app:main"
+sharkx11ctl = "sharkx11.cli.main:main"
+
+[project.urls]
+Homepage = "https://github.com/NArXPE/SharkX11"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sharkx11"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "hardware: needs the real mouse plugged in",
+    "hardware_write: writes settings to the real mouse",
+]
+addopts = "-m 'not hardware and not hardware_write'"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+packages = ["sharkx11"]
+mypy_path = "src"
+ignore_missing_imports = true
+
+# Qt's Python stubs do not model Property()/QML page objects; the UI is checked by
+# QML smoke tests instead. The CLI has dynamic JSON payloads by design.
+[[tool.mypy.overrides]]
+module = ["sharkx11.ui.*", "sharkx11.cli.*"]
+ignore_errors = true

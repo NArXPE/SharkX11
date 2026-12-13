@@ -1,0 +1,3 @@
+#!/bin/sh
+# Wrapper installed by install.sh: run sharkx11ctl inside the Flatpak.
+exec flatpak run --command=sharkx11ctl io.github.carlos.SharkX11 "$@"
